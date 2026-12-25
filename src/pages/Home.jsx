@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Blob, Cymbal, Dashes, Snare } from '../Shapes.jsx'
 import { Reveal, prefersCalm, useSlides } from '../motion.jsx'
 import { artists, slides } from '../content.js'
@@ -12,7 +13,8 @@ const story = [
 
 function Slider() {
   const count = slides.length
-  const { index, setIndex, playing, setPlaying } = useSlides(count, 5000, !prefersCalm())
+  const { index, setIndex, playing, setPlaying } = useSlides(count, 5000)
+  useEffect(() => { if (!prefersCalm()) setPlaying(true) }, [setPlaying])
   const go = (n) => setIndex((index + n + count) % count)
   const place = (i) => {
     const d = (i - index + count) % count
@@ -22,7 +24,7 @@ function Slider() {
     <div className="slider">
       <div className="circles">
         {slides.map((s, i) => (
-          <img key={s.src} className={place(i)} src={s.src} alt={s.alt} aria-hidden={i !== index} style={{ objectPosition: s.position }} />
+          <img key={s.src} className={place(i)} src={s.src} alt={s.alt} loading="lazy" aria-hidden={i !== index} style={{ objectPosition: s.position }} />
         ))}
         <span className="orbit orbit-a" aria-hidden="true"><i /></span>
       </div>
@@ -43,7 +45,7 @@ export default function Home() {
         <div className="wrap">
           <div className="hero-text">
             <h1><span>Mosugu</span> <span>Victor</span></h1>
-            <p>Drummer and music director, at home in gospel, Afropop and jazz.</p>
+            <p>Drummer and music director. The heartbeat behind gospel, Afropop and jazz.</p>
             <div className="actions">
               <a className="btn btn-white" href="/contact/">Book Victor</a>
               <a className="link" href="/performances/">Watch performances</a>
@@ -51,7 +53,7 @@ export default function Home() {
           </div>
           <div className="hero-figure">
             <Blob />
-            <img src="/images/victor-cutout.webp" alt="Victor in a dusty pink jacket and orange glasses, smiling" width="1500" height="1553" fetchPriority="high" />
+            <img src="/images/victor-cutout.webp" srcSet="/images/victor-cutout-760.webp 760w, /images/victor-cutout.webp 1500w" sizes="(max-width: 820px) 90vw, 42vw" alt="Victor in a dusty pink jacket and orange glasses, smiling" width="1500" height="1553" fetchPriority="high" />
           </div>
         </div>
         <div className="ticker" role="group" aria-label="Artists he has played for">
@@ -66,7 +68,7 @@ export default function Home() {
       <section className="layer journey">
         <div className="under wrap">
           <div className="journey-photo">
-            <Blob><img src="/images/studio.jpg" alt="Victor in profile, sticks raised over a studio kit" /></Blob>
+            <Blob><img src="/images/studio.jpg" alt="Victor in profile, sticks raised over a studio kit" loading="lazy" /></Blob>
           </div>
           <div>
             <h2>From Kogi to one of Africa’s biggest stages</h2>
@@ -95,7 +97,7 @@ export default function Home() {
             <Reveal as="a" className="card" href="/gallery/">
               <h3>Gallery</h3><p>Photos from Lagos, Nottingham and beyond.</p>
               <span className="more">Look</span>
-              <img className="object photo" src="/images/experience-2023.jpg" alt="" />
+              <img className="object photo" src="/images/experience-2023.jpg" alt="" loading="lazy" />
             </Reveal>
             <Reveal as="a" className="card" href="/drum-kit/">
               <h3>Drum kit</h3><p>A kit you can play with your keyboard or fingers.</p>

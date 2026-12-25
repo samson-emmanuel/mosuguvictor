@@ -5,7 +5,7 @@ import { photos } from '../content.js'
 
 export default function Gallery() {
   const box = useRef(null)
-  const { index, setIndex, playing, setPlaying } = useSlides(photos.length, 3500, false)
+  const { index, setIndex, playing, setPlaying } = useSlides(photos.length, 3500)
   const photo = photos[index]
   const step = (n) => setIndex((index + n + photos.length) % photos.length)
   const open = (i, play) => { setIndex(i); setPlaying(play); box.current.showModal() }
@@ -22,7 +22,7 @@ export default function Gallery() {
         {photos.map((p, i) => (
           <Reveal as="figure" key={p.src}>
             <button onClick={() => open(i, false)} aria-label={`Open photo: ${p.alt}`}>
-              <img src={p.src} alt={p.alt} style={{ objectPosition: p.position }} />
+              <img src={p.src} alt={p.alt} loading={i > 2 ? 'lazy' : undefined} style={{ objectPosition: p.position }} />
             </button>
             <figcaption>{p.caption}</figcaption>
           </Reveal>

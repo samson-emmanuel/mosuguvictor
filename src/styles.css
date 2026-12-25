@@ -70,9 +70,9 @@ footer nav a:hover { color: var(--text); }
 .grad { background: radial-gradient(55% 75% at 82% 88%, #86a0ff, transparent), radial-gradient(60% 80% at 20% 10%, #17265c, transparent), linear-gradient(120deg, #101a3d, #2a49cf 65%, #3459f0); background-size: 150% 150%; animation: flow 16s ease-in-out infinite alternate; }
 @keyframes flow { from { background-position: 0 0; } to { background-position: 100% 60%; } }
 .blob { position: relative; width: 100%; aspect-ratio: 1; }
-.blob-shape { position: absolute; inset: 0; overflow: hidden; background: #9db3ff; border-radius: 58% 42% 38% 62% / 48% 60% 40% 52%; animation: morph 14s ease-in-out infinite alternate; }
-.blob-shape img { width: 100%; height: 100%; object-fit: cover; }
-@keyframes morph { 50% { border-radius: 42% 58% 60% 40% / 60% 42% 58% 40%; } to { border-radius: 52% 48% 44% 56% / 40% 54% 46% 60%; } }
+.blob-shape { position: absolute; inset: 0; overflow: hidden; background: #9db3ff; border-radius: 58% 42% 38% 62% / 48% 60% 40% 52%; animation: turn 40s linear infinite; }
+/* The shape turns while its photo turns back, so the outline changes and the photo stays upright. */
+.blob-shape img { width: 100%; height: 100%; object-fit: cover; scale: 1.15; animation: turn 40s linear infinite reverse; }
 .orbit { position: absolute; inset: -7%; border-radius: 50%; border: 1.5px solid rgb(255 255 255 / .28); animation: turn 22s linear infinite; pointer-events: none; }
 .orbit-b { inset: -14%; border-style: dashed; animation-duration: 38s; animation-direction: reverse; }
 .orbit i { position: absolute; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: #fff; top: 14.6%; left: 14.6%; translate: -50% -50%; }
@@ -113,7 +113,7 @@ footer nav a:hover { color: var(--text); }
 .journey ol { list-style: none; margin: 2.75rem 0 2.5rem; padding: 0; display: grid; gap: 2.5rem; }
 .journey li { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; max-width: 27rem; }
 .journey li:nth-child(2) { margin-left: clamp(0rem, 6vw, 5rem); }
-.step { width: 3rem; height: 3rem; display: grid; place-items: center; background: var(--cobalt); color: #fff; font: 700 1.1rem/1 var(--display); border-radius: 58% 42% 38% 62% / 48% 60% 40% 52%; animation: morph 9s ease-in-out infinite alternate; }
+.step { width: 3rem; height: 3rem; display: grid; place-items: center; background: var(--cobalt); color: #fff; font: 700 1.1rem/1 var(--display); border-radius: 58% 42% 38% 62% / 48% 60% 40% 52%; }
 .journey h3, .card h3 { font: 600 1.4rem/1.25 var(--display); letter-spacing: -.02em; }
 .journey li p { color: var(--soft); margin-top: .35rem; }
 .dashes { position: absolute; left: calc(100% + .75rem); top: 1.4rem; width: 5.5rem; }
@@ -258,6 +258,7 @@ textarea { resize: vertical; }
   .top nav a { font-size: 1.15rem; padding: .7rem 1rem; border-radius: .75rem; }
   .hero > .wrap, .journey > .wrap, .page-head:not(.compact) > .wrap, .contact, .note, .group, .story { grid-template-columns: minmax(0, 1fr); }
   .top:has(nav.open) { animation: none; }
+  .grad { animation: none; background-size: 100% 100%; }
   .hero > .wrap { gap: 0; padding-top: 6.5rem; }
   .hero-text { padding-bottom: 0; }
   .hero-figure { min-height: 0; height: min(92vw, 34rem); margin-top: 3rem; }

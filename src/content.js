@@ -14,14 +14,14 @@ export const links = {
 export const whatsapp = ''
 
 export const videos = [
-  { id: 'KczDX8Aw_-4', title: 'The Experience 2023', note: 'Lagos. Filmed by TheDrumHub' },
-  { id: 'K_mVaDA3m2c', title: 'African praise session', note: 'Live, from behind the kit' },
-  { id: 'bUXjgWwu290', title: 'CCI Ikeja', note: 'Full session with the team' },
-  { id: 'pL9ni2C2ywA', title: 'Theophilus Sunday', note: 'Nottingham' },
-  { id: 'M_O_GRB2xkg', title: 'Tape 2026', note: 'Live' },
-  { id: '4KQS8KFSC8Q', title: 'Ibare', note: 'His own release' },
-  { id: 'U3yBxUf7pvE', title: 'John P. Kee medley', note: 'Studio' },
-  { id: 'FYOaA4quQRU', title: 'His story, in his words', note: 'Interview with Toch Sticks Music' },
+  { id: 'KczDX8Aw_-4', title: 'The Experience 2023', note: 'Lagos. Filmed by TheDrumHub', uploaded: '2023-12-09T06:03:56-08:00', seconds: 502 },
+  { id: 'K_mVaDA3m2c', title: 'African praise session', note: 'Live, from behind the kit', uploaded: '2026-01-21T14:04:53-08:00', seconds: 609 },
+  { id: 'bUXjgWwu290', title: 'CCI Ikeja', note: 'Full session with the team', uploaded: '2026-06-07T12:55:09-07:00', seconds: 420 },
+  { id: 'pL9ni2C2ywA', title: 'Theophilus Sunday', note: 'Nottingham', uploaded: '2026-09-23T06:08:14-07:00', seconds: 527 },
+  { id: 'M_O_GRB2xkg', title: 'Tape 2026', note: 'Live', uploaded: '2026-07-12T03:32:04-07:00', seconds: 395 },
+  { id: '4KQS8KFSC8Q', title: 'Ibare', note: 'His own release', uploaded: '2025-11-23T03:00:14-08:00', seconds: 241 },
+  { id: 'U3yBxUf7pvE', title: 'John P. Kee medley', note: 'Studio', uploaded: '2026-05-03T10:43:07-07:00', seconds: 400 },
+  { id: 'FYOaA4quQRU', title: 'His story, in his words', note: 'Interview with Toch Sticks Music', uploaded: '2024-06-18T11:30:06-07:00', seconds: 2309 },
 ]
 
 export const artists = {

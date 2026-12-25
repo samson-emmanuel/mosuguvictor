@@ -3,9 +3,9 @@ import { useEffect, useRef, useState } from 'react'
 export const prefersCalm = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // Current slide, advancing on a timer while playing.
-export function useSlides(count, ms, startPlaying) {
+export function useSlides(count, ms) {
   const [index, setIndex] = useState(0)
-  const [playing, setPlaying] = useState(startPlaying)
+  const [playing, setPlaying] = useState(false)
   useEffect(() => {
     if (!playing) return
     const t = setTimeout(() => setIndex((i) => (i + 1) % count), ms)
