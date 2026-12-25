@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+
+# Logs
+logs/
+*.log
+
+# Test output and caches
+coverage/
+.cache/
+.eslintcache
+
+# Hosting
+.vercel/
+.netlify/
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
