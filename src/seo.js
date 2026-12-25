@@ -1,5 +1,5 @@
 // Search and link-preview details for every page.
-import { links, videos } from './content.js'
+import { email, links, phone, videos } from './content.js'
 
 // Your live address, with no slash at the end (e.g. 'https://mosuguvictor.com').
 // On Vercel and Netlify builds it is detected automatically when left empty.
@@ -66,6 +66,7 @@ function structuredData(key, base) {
       nationality: { '@type': 'Country', name: 'Nigeria' },
       birthPlace: { '@type': 'Place', name: 'Kogi State, Nigeria' },
       knowsAbout: ['Drums', 'Gospel music', 'Afropop', 'Jazz', 'Music direction'],
+      contactPoint: { '@type': 'ContactPoint', contactType: 'booking', telephone: phone, email },
       sameAs: [links.instagram, links.youtube, links.facebook, links.paiste, links.airgigs],
     },
     { '@type': 'WebSite', '@id': `${base}/#site`, name, alternateName: 'Victor Mosugu', url: `${base}/`, inLanguage: 'en', about: person },

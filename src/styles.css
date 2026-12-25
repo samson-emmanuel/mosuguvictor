@@ -235,7 +235,10 @@ label { color: var(--soft); }
 input, select, textarea { display: block; width: 100%; min-height: 3.2rem; margin-top: .4rem; padding: .6rem 1rem; background: var(--ground); color: var(--text); border: 1px solid #56648c; border-radius: .75rem; transition: border-color .2s; }
 input:hover, select:hover, textarea:hover { border-color: var(--sky); }
 textarea { resize: vertical; }
-.status { margin-top: 1rem; white-space: pre-line; }
+.send { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn-quiet { background: var(--panel-up); }
+.btn-quiet:hover { background: var(--line); }
+.contact dl { margin: 2rem 0; }
 
 /* Christmas note */
 .note { min-height: 100svh; display: grid; grid-template-columns: 1fr 1fr; gap: var(--edge); padding: var(--edge); }

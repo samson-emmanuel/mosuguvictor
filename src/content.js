@@ -2,16 +2,16 @@
 
 export const links = {
   instagram: 'https://www.instagram.com/mosuguvictor/',
-  instagramDM: 'https://ig.me/m/mosuguvictor',
   facebook: 'https://www.facebook.com/mosuguvictor',
   youtube: 'https://www.youtube.com/@mosuguvictor4142',
   airgigs: 'https://www.airgigs.com/user/mosuguv',
   paiste: 'https://www.paiste.com/en/musicians/victor-mosugu',
 }
 
-// Add a number in international format, digits only (e.g. '2348012345678').
-// The booking form then sends to WhatsApp instead of Instagram.
-export const whatsapp = ''
+// Bookings go to WhatsApp first, with email as the second choice.
+export const phone = '+234 816 685 7861'
+export const whatsapp = phone.replace(/\D/g, '')
+export const email = 'mosuguv@gmail.com'
 
 export const videos = [
   { id: 'KczDX8Aw_-4', title: 'The Experience 2023', note: 'Lagos. Filmed by TheDrumHub', uploaded: '2023-12-09T06:03:56-08:00', seconds: 502 },

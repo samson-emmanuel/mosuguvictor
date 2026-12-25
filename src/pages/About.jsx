@@ -17,7 +17,7 @@ export default function About() {
           </p>
           <p>
             Then came the stages. He played behind Yemi Alade and became resident drummer at House on
-            the Rock, the church that hosts The Experience, one of Africa’s largest gospel concerts.
+            the Rock, the church that hosts The Experience, the biggest gospel concert in the world.
           </p>
           <p>
             After more than twenty years of playing, he is as comfortable in a worship set as he is in

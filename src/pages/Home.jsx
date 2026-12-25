@@ -8,7 +8,7 @@ const names = Object.values(artists).flat()
 const story = [
   ['Kogi State', 'Victor was born and raised here. He has now been playing for more than twenty years.'],
   ['Lagos', 'He moved to the city to play, and the clips he posted of himself drumming travelled far.'],
-  ['The Experience', 'He became resident drummer at House on the Rock, the church behind one of Africa’s largest gospel concerts.'],
+  ['The Experience', 'He became resident drummer at House on the Rock, the church behind the biggest gospel concert in the world.'],
 ]
 
 function Slider() {
@@ -71,7 +71,7 @@ export default function Home() {
             <Blob><img src="/images/studio.jpg" alt="Victor in profile, sticks raised over a studio kit" loading="lazy" /></Blob>
           </div>
           <div>
-            <h2>From Kogi to one of Africa’s biggest stages</h2>
+            <h2>From Kogi to the biggest gospel concert in the world</h2>
             <ol>
               {story.map(([place, text], i) => (
                 <Reveal as="li" key={place}>
